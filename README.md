@@ -15,7 +15,7 @@ Connect Cursor to the **NETDOI Partner Open API** (white-label wholesale eSIM) w
 ### Local development
 
 ```bash
-git clone https://github.com/laolotto/netdoi-partner-cursor-plugin.git
+git clone https://github.com/Netdoicom/netdoi-partner-cursor-plugin.git
 mkdir -p ~/.cursor/plugins/local
 cp -r cursor-plugin ~/.cursor/plugins/local/netdoi-partner
 ```
