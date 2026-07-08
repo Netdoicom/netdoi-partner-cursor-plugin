@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cursor/plugins/main/schemas/plugin.schema.json",
+  "name": "netdoi-partner",
+  "displayName": "NETDOI Partner API",
+  "description": "Integrate NETDOI white-label wholesale eSIM Partner API from Cursor — docs, HMAC signing, and Sandbox API calls via OAuth.",
+  "version": "1.0.0",
+  "author": {
+    "name": "NETDOI",
+    "email": "support@netdoi.com"
+  },
+  "publisher": "netdoi",
+  "homepage": "https://netdoi.com/partner",
+  "repository": "https://github.com/laolotto/netdoi-partner-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "netdoi",
+    "esim",
+    "partner-api",
+    "wholesale",
+    "mcp",
+    "b2b",
+    "hmac"
+  ],
+  "category": "developer-tools",
+  "tags": ["api", "esim", "partner", "integration", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

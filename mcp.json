@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "netdoi-partner": {
+      "type": "http",
+      "url": "https://netdoi.com/api/mcp"
+    }
+  }
+}
